@@ -1,0 +1,17 @@
+{
+  "cwd": "C:\\Eksternal\\Raka M\\Tugas Kuliah\\Semester 5\\PPB\\Taskara",
+  "type": [
+    "web"
+  ],
+  "name": "Taskara",
+  "framework": "core",
+  "template": "single-view",
+  "bundler": false,
+  "theming": {
+    "customColor": false,
+    "color": "#007aff",
+    "darkMode": false,
+    "iconFonts": true
+  },
+  "customBuild": false
+}
